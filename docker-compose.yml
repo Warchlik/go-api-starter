@@ -1,0 +1,4 @@
+name: starter-go-api
+
+services:
+  api:
